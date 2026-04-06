@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Begivenheder — NUNANI Kulturcenter</title>
+  <meta name="description" content="Koncerter, workshops, foredrag og filmvisninger. Se alle kommende begivenheder i NUNANI Kulturcenter.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- ── Page hero ──────────────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="page-hero-label">Hvad sker der</p>
+      <h1 class="page-hero-title">Begivenheder</h1>
+      <p class="page-hero-sub">Musik, samtale, mad, film og sprog. Noget sker her hele tiden — og du er velkommen.</p>
+    </div>
+  </section>
+
+  <!-- ── Featured event ─────────────────────────────────────── -->
+  <section class="featured-event">
+    <div class="featured-inner">
+      <div>
+        <span class="featured-badge">⭑ Fremhævet begivenhed</span>
+        <h2 class="featured-title">Åbningsfest</h2>
+        <p class="featured-date">30. juni 2026 · Fra kl. 16</p>
+        <p class="featured-desc">
+          Den dag vi har ventet på. NUNANI åbner sine døre med grønlandsk musik,
+          mad og ord fra Nuuk til København. Gratis entré hele dagen.
+          Kom som du er. Bring nogen du holder af.
+        </p>
+        <a href="besoeg.html" class="btn-primary">
+          Kom til åbning
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+      <div class="featured-visual">
+        <span class="featured-visual-text" aria-hidden="true" style="color: var(--color-ochre); opacity: 0.9;">30/6</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Filterbar + grid ───────────────────────────────────── -->
+  <section class="events-filter-section">
+    <div class="events-filter-inner">
+
+      <div class="filter-bar" role="group" aria-label="Filtrer begivenheder">
+        <button class="filter-btn active" data-filter="alle">Alle</button>
+        <button class="filter-btn" data-filter="udstilling">Udstillinger</button>
+        <button class="filter-btn" data-filter="koncert">Koncerter</button>
+        <button class="filter-btn" data-filter="foredrag">Foredrag</button>
+        <button class="filter-btn" data-filter="workshop">Workshops</button>
+        <button class="filter-btn" data-filter="mad">Mad</button>
+        <button class="filter-btn" data-filter="film">Film</button>
+      </div>
+
+      <div class="events-list-grid">
+
+        <article class="event-card fade-in" data-category="udstilling">
+          <div class="event-card-body">
+            <span class="event-card-badge">Udstilling</span>
+            <p class="event-card-date">Løbende fra 30. juni 2026</p>
+            <h3 class="event-card-title">Inuit i dag — fotoudstilling</h3>
+            <p class="event-card-desc">Grønlandsk hverdagsliv fotograferet af grønlændere. Ikke det eksotiske. Det rigtige.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-1" data-category="workshop">
+          <div class="event-card-body">
+            <span class="event-card-badge">Workshop</span>
+            <p class="event-card-date">7. juli 2026</p>
+            <h3 class="event-card-title">Kalaallisut for begyndere</h3>
+            <p class="event-card-desc">Lær de første ord på grønlandsk med en grønlandsk underviser. Åbent for alle niveauer.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-2" data-category="film">
+          <div class="event-card-body">
+            <span class="event-card-badge">Film</span>
+            <p class="event-card-date">14. juli 2026</p>
+            <h3 class="event-card-title">Nuummioq — filmvisning</h3>
+            <p class="event-card-desc">Grønlandsk spillefilm med dansk undertekst. En af de bedste grønlandske film nogensinde lavet.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in" data-category="foredrag">
+          <div class="event-card-body">
+            <span class="event-card-badge">Debat</span>
+            <p class="event-card-date">21. juli 2026</p>
+            <h3 class="event-card-title">Arktisk stormvejr</h3>
+            <p class="event-card-desc">Hvad betyder den geopolitiske situation for grønlænderne selv? Grønlandske stemmer i debat.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-1" data-category="mad">
+          <div class="event-card-body">
+            <span class="event-card-badge">Mad</span>
+            <p class="event-card-date">28. juli 2026</p>
+            <h3 class="event-card-title">Smag Grønland</h3>
+            <p class="event-card-desc">Grønlandsk madkultur og fortællinger om råvarerne. Spisning og samtale om bordets geografi.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-2" data-category="koncert">
+          <div class="event-card-body">
+            <span class="event-card-badge">Koncert</span>
+            <p class="event-card-date">4. august 2026</p>
+            <h3 class="event-card-title">Joik møder elektronika</h3>
+            <p class="event-card-desc">Grønlandsk-dansk musikfusion. Traditionel joiksang møder elektronisk lyd. Noget nyt opstår.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in" data-category="workshop">
+          <div class="event-card-body">
+            <span class="event-card-badge">Workshop</span>
+            <p class="event-card-date">8. august 2026</p>
+            <h3 class="event-card-title">Børneworkshop: Tegn Grønland</h3>
+            <p class="event-card-desc">For børn 6–12 år. Tegn, fortæl og opdage Grønland gennem kunst. Gratis deltagelse.</p>
+            <a href="#" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Newsletter ─────────────────────────────────────────── -->
+  <section class="section newsletter">
+    <div class="newsletter-inner fade-in">
+      <h2 class="newsletter-title">Gå ikke glip af noget</h2>
+      <p class="newsletter-sub">Tilmeld dig og få nyheder fra NUNANI direkte i indbakken.</p>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input type="email" class="newsletter-input" placeholder="din@email.dk" required aria-label="Email adresse">
+        <button type="submit" class="newsletter-btn">Tilmeld</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="main.js"></script>
+</body>
+</html>

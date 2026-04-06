@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NUNANI Kulturcenter — Et hjem i landet</title>
+  <meta name="description"
+    content="NUNANI er et kulturcenter hvor grønlænderne har stemmen — og danskerne er velkomne til at lytte, lære og blive nysgerrige. Åbner 30. juni 2026 i København.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <div id="nav-placeholder"></div>
+
+  <!-- ── Hero ──────────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <img class="hero-bg-map" src="Tegnebræt 4.svg" alt="Baggrundsbillede — hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">NUNANI Kulturcenter · København</p>
+      <h1 class="hero-headline">
+        <span class="line-1">Vi kender kortet.</span>
+        <span class="line-2">Nu lærer vi landet.</span>
+      </h1>
+      <p class="hero-sub">
+        NUNANI Kulturcenter åbner 30. juni 2026 i København.
+        Et levende sted. Ikke et museum.
+      </p>
+
+      <div class="countdown" role="timer" aria-label="Nedtælling til åbning">
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-days">—</span>
+          <span class="countdown-label">Dage</span>
+        </div>
+        <span class="countdown-divider" aria-hidden="true">·</span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-hours">—</span>
+          <span class="countdown-label">Timer</span>
+        </div>
+        <span class="countdown-divider" aria-hidden="true">·</span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-minutes">—</span>
+          <span class="countdown-label">Min</span>
+        </div>
+        <span class="countdown-divider" aria-hidden="true">·</span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-seconds">—</span>
+          <span class="countdown-label">Sek</span>
+        </div>
+      </div>
+
+      <a href="#begivenheder" class="hero-cta">
+        Se hvad der sker
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12" />
+          <polyline points="12 5 19 12 12 19" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Om centeret ────────────────────────────────────────── -->
+  <section class="section about">
+    <div class="section-inner about-grid">
+      <div class="about-text fade-in">
+        <p class="section-label">Om os</p>
+        <h2 class="section-title">Ikke et arkiv.<br>En stemme i nuet.</h2>
+        <div class="divider"></div>
+        <p>
+          NUNANI betyder 'i landet' og 'hjemme' på kalaallisut. Vi er et kulturcenter
+          hvor grønlænderne har stemmen — og danskerne er velkomne til at lytte,
+          lære og blive nysgerrige.
+        </p>
+        <p>
+          Ikke et museum. Et levende sted. Her mødes kunst, sprog, mad og samtale.
+          Her er grønlænderne ikke et tema — de er værterne.
+        </p>
+        <p style="margin-top:1.4em">
+          <a href="om.html"
+            style="color:var(--color-midnight);font-weight:600;font-size:.875rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:1px solid var(--color-midnight);padding-bottom:2px">
+            Lær os at kende →
+          </a>
+        </p>
+      </div>
+      <div class="about-visual fade-in fade-in-delay-2">
+        <div class="about-map-container">
+          <img class="about-map-img img-placeholder" src="Tegnebræt 4.svg" alt="Billede — om centeret">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Hvad vi tilbyder ──────────────────────────────────── -->
+  <section class="section offerings">
+    <div class="section-inner">
+      <p class="section-label fade-in">Hvad vi tilbyder</p>
+      <h2 class="section-title fade-in">Fire måder at komme tættere på.</h2>
+      <div class="offerings-grid">
+        <div class="offering-card fade-in fade-in-delay-1">
+          <div class="offering-icon">◈</div>
+          <h3 class="offering-title">Udstillinger</h3>
+          <p class="offering-text">Grønlandsk kunst fortalt af grønlænderne selv. Ikke forklaret udefra — oplevet
+            indefra.</p>
+        </div>
+        <div class="offering-card fade-in fade-in-delay-2">
+          <div class="offering-icon">◎</div>
+          <h3 class="offering-title">Begivenheder</h3>
+          <p class="offering-text">Koncerter, foredrag, filmvisninger og debatter. Noget sker her hele tiden.</p>
+        </div>
+        <div class="offering-card fade-in fade-in-delay-3">
+          <div class="offering-icon">◯</div>
+          <h3 class="offering-title">Sprog</h3>
+          <p class="offering-text">Kalaallisut-workshops og sprogcafeer. Sproget er nøglen til kulturen.</p>
+        </div>
+        <div class="offering-card fade-in fade-in-delay-4">
+          <div class="offering-icon">◉</div>
+          <h3 class="offering-title">Fællesskab</h3>
+          <p class="offering-text">Et hjem for grønlændere i Danmark. Et mødested for nysgerrige danskere.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Kommende begivenheder ──────────────────────────────── -->
+  <section class="section events-preview" id="begivenheder">
+    <div class="section-inner">
+      <div class="events-preview-header fade-in">
+        <div>
+          <p class="section-label">Begivenheder</p>
+          <h2 class="section-title">Kom og vær med.</h2>
+        </div>
+        <a href="begivenheder.html" class="see-all-link">
+          Se alle begivenheder →
+        </a>
+      </div>
+      <div class="events-grid">
+
+        <article class="event-card fade-in fade-in-delay-1">
+          <div class="event-card-body">
+            <span class="event-card-badge">Åbning</span>
+            <p class="event-card-date">30. juni 2026</p>
+            <h3 class="event-card-title">Åbningsfest</h3>
+            <p class="event-card-desc">Fejr åbningen med grønlandsk musik, mad og stemmer fra Nuuk til København.</p>
+            <a href="begivenheder.html" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-2">
+          <div class="event-card-body">
+            <span class="event-card-badge">Workshop</span>
+            <p class="event-card-date">7. juli 2026</p>
+            <h3 class="event-card-title">Kalaallisut for begyndere</h3>
+            <p class="event-card-desc">Lær de første ord på grønlandsk. Sproget åbner en dør ingen kort kan vise.</p>
+            <a href="begivenheder.html" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+        <article class="event-card fade-in fade-in-delay-3">
+          <div class="event-card-body">
+            <span class="event-card-badge">Film</span>
+            <p class="event-card-date">14. juli 2026</p>
+            <h3 class="event-card-title">Nuummioq — filmvisning</h3>
+            <p class="event-card-desc">Grønlandsk spillefilm med dansk undertekst. En af de største grønlandske film
+              nogensinde.</p>
+            <a href="begivenheder.html" class="event-card-link">Læs mere →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Interaktivt element ────────────────────────────────── -->
+  <section class="quote-section">
+    <div class="quote-inner">
+      <h2 class="quote-headline fade-in">Hvad ved du om Grønland?</h2>
+      <div class="quote-input-wrapper fade-in fade-in-delay-1">
+        <input type="text" class="quote-input" id="quote-input" placeholder="Skriv noget — og tryk enter"
+          autocomplete="off" spellcheck="false" aria-label="Skriv hvad du ved om Grønland">
+        <span class="quote-input-hint">↵ Enter</span>
+      </div>
+      <div class="quote-response hidden" id="quote-response" aria-live="polite">
+        <p class="quote-text" id="quote-text"></p>
+        <p class="quote-sub">Kom og hør mere — åbner 30. juni</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Nyhedsbrev ─────────────────────────────────────────── -->
+  <section class="section newsletter">
+    <div class="newsletter-inner fade-in">
+      <h2 class="newsletter-title">Vær den første til at vide<br>hvad der sker i NUNANI</h2>
+      <p class="newsletter-sub">Ingen spam. Kun det der betyder noget.</p>
+      <form class="newsletter-form" id="newsletter-form" novalidate>
+        <input type="email" class="newsletter-input" placeholder="din@email.dk" required aria-label="Email adresse">
+        <button type="submit" class="newsletter-btn">Tilmeld</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="footer-placeholder"></div>
+  <script src="main.js"></script>
+</body>
+
+</html>
